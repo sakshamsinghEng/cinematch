@@ -1,0 +1,503 @@
+
+/* =====================================
+   CINEMATCH - GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090d18;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    width: 100%;
+    padding: 22px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #101729;
+    border-bottom: 1px solid #263149;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #eab308;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #b8c1d3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #eab308;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background:
+        linear-gradient(
+            rgba(9, 13, 24, 0.80),
+            rgba(9, 13, 24, 0.97)
+        ),
+        radial-gradient(
+            ellipse at top,
+            #263b64,
+            #090d18 70%
+        );
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tagline {
+    color: #eab308;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #eab308;
+}
+
+.subtitle {
+    max-width: 650px;
+    margin: auto;
+
+    color: #aab3c5;
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+
+/* =====================================
+   SEARCH BOX
+===================================== */
+
+.search-box {
+    max-width: 650px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+
+    padding: 7px;
+
+    background: #182238;
+    border: 1px solid #35425c;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.search-box:focus-within {
+    border-color: #eab308;
+    box-shadow: 0 0 15px rgba(234, 179, 8, 0.15);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 15px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: #8591a8;
+}
+
+.search-box button {
+    padding: 14px 28px;
+
+    background: #eab308;
+    color: #111827;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #facc15;
+    transform: scale(1.03);
+}
+
+.search-hint {
+    margin-top: 18px;
+    color: #77839a;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   STATUS MESSAGE
+===================================== */
+
+.message {
+    text-align: center;
+    color: #eab308;
+
+    font-size: 14px;
+
+    margin: 25px 15px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   MOVIE SECTIONS
+===================================== */
+
+.movie-section {
+    padding: 55px 8%;
+}
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.section-tag {
+    color: #eab308;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.movie-section h2,
+.about-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #9ca8bd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   MOVIE GRID
+===================================== */
+
+.movie-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(190px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =====================================
+   MOVIE CARD
+===================================== */
+
+.movie-card {
+    background: #141e32;
+
+    border: 1px solid #263149;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #eab308;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 285px;
+
+    object-fit: cover;
+    display: block;
+
+    background: #263149;
+}
+
+.movie-info {
+    padding: 16px;
+}
+
+.movie-info h3 {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+.movie-info p {
+    color: #aab3c5;
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+.movie-info button {
+    width: 100%;
+
+    padding: 11px;
+
+    background: #eab308;
+    color: #111827;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie-info button:hover {
+    background: #facc15;
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-section {
+    padding: 80px 8%;
+
+    background: #101729;
+    border-top: 1px solid #263149;
+    border-bottom: 1px solid #263149;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-section h2 {
+    margin-bottom: 20px;
+}
+
+.about-section p:not(.section-tag) {
+    color: #aab3c5;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    padding: 40px 20px;
+
+    text-align: center;
+
+    background: #090d18;
+}
+
+.footer .logo {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #9ca8bd;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.footer .copyright {
+    color: #657189;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   HIDDEN ELEMENTS
+===================================== */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 20px;
+    }
+
+    .movie-section {
+        padding: 40px 5%;
+    }
+
+    .movie-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 15px;
+    }
+
+    .movie-card img {
+        height: 240px;
+    }
+
+    .about-section {
+        padding: 60px 7%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 22px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .search-box {
+        padding: 5px;
+    }
+
+    .search-box input {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .search-box button {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+
+    .movie-card img {
+        height: 200px;
+    }
+
+    .movie-info {
+        padding: 10px;
+    }
+
+    .movie-info h3 {
+        font-size: 14px;
+    }
+
+    .movie-info button {
+        font-size: 10px;
+        padding: 10px 5px;
+    }
+
+}
